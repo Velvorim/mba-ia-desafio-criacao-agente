@@ -1,0 +1,10 @@
+[project]
+name = "residencial-aurora"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "google-adk==2.16.1",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.56.0",
+]
